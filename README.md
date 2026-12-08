@@ -1,4 +1,4 @@
-# Ex. No: 10 – Packet Tracer: Subnetting Scenario
+<img width="1600" height="947" alt="WhatsApp Image 2026-12-08 at 6 37 50 PM" src="https://github.com/user-attachments/assets/f3c9fdb9-eb22-4c3f-8689-188f0689e280" /># Ex. No: 10 – Packet Tracer: Subnetting Scenario
 # Date: 8.12.2026
 ________________________________________<br>
 # Objective
@@ -17,7 +17,8 @@ ________________________________________<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________
 # Network Topology Diagram
-<img width="1600" height="948" alt="WhatsApp Image 2026-12-08 at 6 12 32 PM" src="https://github.com/user-attachments/assets/46975fa9-e9f3-4cec-bf15-7d171c726523" />
+<img width="1600" height="949" alt="WhatsApp Image 2026-12-08 at 6 33 25 PM" src="https://github.com/user-attachments/assets/c78646c4-f54e-479f-8f27-75f7ea8fe25b" />
+
 
 
 ________________________________________
@@ -114,8 +115,9 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-<img width="1600" height="948" alt="WhatsApp Image 2026-12-08 at 6 13 31 PM" src="https://github.com/user-attachments/assets/bd62ed4e-4f30-4dbe-9ce9-5bbc5f08d283" />
-<img width="1600" height="944" alt="WhatsApp Image 2026-12-08 at 6 14 28 PM" src="https://github.com/user-attachments/assets/aa6e56e3-6bd1-44b6-b0e6-da6412c68172" />
+<img width="1600" height="951" alt="WhatsApp Image 2026-12-08 at 6 36 01 PM" src="https://github.com/user-attachments/assets/3323c2da-228b-4122-a9a1-9edac11b1cda" />
+<img width="1600" height="947" alt="WhatsApp Image 2026-12-08 at 6 37 50 PM" src="https://github.com/user-attachments/assets/d1306258-efa1-492d-b100-82dd08151c01" />
+<img width="1600" height="950" alt="WhatsApp Image 2026-12-08 at 6 38 13 PM" src="https://github.com/user-attachments/assets/802de276-c3ad-4d78-a3e3-4c430c0ee842" />
 
 ________________________________________<br>
 # Result
