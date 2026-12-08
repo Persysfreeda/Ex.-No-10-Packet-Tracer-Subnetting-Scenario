@@ -1,4 +1,4 @@
-<img width="1600" height="947" alt="WhatsApp Image 2026-12-08 at 6 37 50 PM" src="https://github.com/user-attachments/assets/f3c9fdb9-eb22-4c3f-8689-188f0689e280" /># Ex. No: 10 – Packet Tracer: Subnetting Scenario
+# Ex. No: 10 – Packet Tracer: Subnetting Scenario
 # Date: 8.12.2026
 ________________________________________<br>
 # Objective
